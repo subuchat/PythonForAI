@@ -65,5 +65,5 @@ You can learn here Python , also if you know - can brush up
     - Then jump to DeepLearningExamples , you may check with CNN and then RNN and then NLP related different usage
     
   *  Jumping towards LLM usage
-   - Lets check with Basic connection and calling using OpenAI APIs ( need to check in )
+   - Lets check with Basic connection and calling using OpenAI APIs/ hugging face APIs ( need to update few more)
    - Experiements with pydantic usage , to understand structured output from LLM
